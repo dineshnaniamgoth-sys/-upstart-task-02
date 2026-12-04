@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A clean, responsive demo website built for the UpStartInterns Task 02 static-site deployment project.">
+  <meta name="theme-color" content="#10172a">
+  <title>LaunchPad — Build something great</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="LaunchPad home"><span class="brand-mark">L</span> LaunchPad</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#features">Features</a><a href="#about">About</a><a class="nav-cta" href="#contact">Get in touch</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> SIMPLE IDEAS. REAL PROGRESS.</p>
+        <h1>Build something <span>great.</span></h1>
+        <p class="hero-text">A lightweight, responsive website that is fast, accessible, and ready to go live on a global CDN.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#features">Explore features <span aria-hidden="true">→</span></a>
+          <a class="button secondary" href="#about">Learn more</a>
+        </div>
+        <div class="trust-row"><span class="check">✓</span> Fast loading <span class="check">✓</span> Mobile friendly <span class="check">✓</span> HTTPS ready</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of a website dashboard">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-card">
+          <div class="card-top"><span></span><span></span><span></span><b>YOUR NEXT BIG IDEA</b></div>
+          <div class="chart-label">Progress overview</div>
+          <div class="chart"><div class="bar b1"></div><div class="bar b2"></div><div class="bar b3"></div><div class="bar b4"></div><div class="bar b5"></div><div class="bar b6"></div><div class="bar b7"></div></div>
+          <div class="metric-row"><div><strong>98.6%</strong><small>Performance</small></div><div><strong>24/7</strong><small>Always online</small></div></div>
+          <div class="status"><i></i> All systems ready</div>
+        </div>
+        <div class="floating-badge">✦ Made for the web</div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container">
+        <p class="eyebrow centered">WHAT YOU GET</p>
+        <h2 class="section-title">Everything you need to <span>launch.</span></h2>
+        <p class="section-intro">A small, dependable foundation for your next online project.</p>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">⚡</div><h3>Quick by design</h3><p>No heavy frameworks or build process. Just clean HTML, CSS, and JavaScript.</p></article>
+          <article class="feature-card"><div class="feature-icon">◈</div><h3>Works everywhere</h3><p>Responsive layouts adapt smoothly to phones, tablets, and desktop screens.</p></article>
+          <article class="feature-card"><div class="feature-icon">🔒</div><h3>Secure delivery</h3><p>Deploy on a hosting platform that provides HTTPS and edge delivery.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <div class="about-mark">LP<span>.</span></div>
+      <div><p class="eyebrow">THE PROJECT</p><h2>Small, simple, <span>ready to grow.</span></h2><p>This demo site is intentionally static. That means the hosting platform can cache its files close to visitors, helping pages load quickly around the world.</p></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><div><p class="eyebrow">YOUR TURN</p><h2>Ready to put your idea online?</h2><p>Deploy this project and share your live HTTPS link.</p></div><a class="button light" href="mailto:hello@example.com">Say hello <span aria-hidden="true">→</span></a></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#"><span class="brand-mark">L</span> LaunchPad</a><p>Built as a static-site deployment demo · 2026</p></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
